@@ -1,0 +1,1 @@
+background_color: tuple[int, int, int] = (25, 25, 25)

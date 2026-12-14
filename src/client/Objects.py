@@ -1,0 +1,2 @@
+
+game_object = None
