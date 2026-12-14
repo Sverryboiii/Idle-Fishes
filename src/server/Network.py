@@ -1,5 +1,6 @@
+from src.server.PackageHandler import package_handler
 from src.server import events
-import socket
+import socket, json
 
 class Network:
     def __init__(self):
@@ -24,6 +25,7 @@ class Network:
                     connection.close()
                     continue
 
+                package_handler.handle_package(json.loads(pkg.decode()))
                 connection.sendall(b"Server pinged!")
 
                 connection.close()
