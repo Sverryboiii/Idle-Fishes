@@ -1,0 +1,30 @@
+{
+    "types": {
+        "rod": 0,
+        "line": 1,
+        "bobber": 2,
+        "bait": 3
+    },
+    "rods": [
+        {
+            "attributes": {
+                "speed": 1
+            }
+        }
+    ],
+    "lines": [
+        {
+            "attributes": {}
+        }
+    ],
+    "bobbers": [
+        {
+            "attributes": {}
+        }
+    ],
+    "baits": [
+        {
+            "attributes": {}
+        }
+    ]
+}

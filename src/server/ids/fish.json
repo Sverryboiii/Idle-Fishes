@@ -1,0 +1,19 @@
+{
+    "fish": [
+        {
+            "name": "cod"
+        }
+    ],
+    "rarities": [
+        "raw",
+        "medium_raw",
+        "medium",
+        "medium_rare",
+        "rare",
+        "well_done",
+        "overcooked",
+        "charcaol",
+        "burning",
+        "lava"
+    ]
+}

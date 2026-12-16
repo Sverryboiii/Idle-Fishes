@@ -2,7 +2,7 @@ from src.server.Network import network
 from src.server.CommandHandler import command_handler
 from src.server.Tick import tick
 from src.server import events, FileManager
-import threading, sys, sqlite3
+import threading, sys
 
 def main():
 
