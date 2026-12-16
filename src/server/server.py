@@ -1,12 +1,12 @@
 from src.server.Network import network
 from src.server.CommandHandler import command_handler
 from src.server.Tick import tick
-from src.server import events, FileManager
+from src.server import events, DatabaseManager
 import threading, sys
 
 def main():
 
-    FileManager.register_database()
+    DatabaseManager.register_database()
 
     server_thread = threading.Thread(target=network.start_server)
     ticking_thread = threading.Thread(target=tick.start_tick_loop)

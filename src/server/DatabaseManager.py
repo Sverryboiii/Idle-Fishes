@@ -2,10 +2,10 @@ from src.server import FileManager, Config
 from contextlib import closing
 import sqlite3
 
-def login(uuid: str, password: str):
+def connect_user(uuid: str, password: str):
     pass
 
-def register(uid, name, password):
+def create_user(uid, name, password):
 
     with closing(sqlite3.connect(FileManager.database_path, timeout=10.0)) as db:
         db.execute("""
